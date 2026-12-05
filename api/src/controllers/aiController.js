@@ -141,7 +141,7 @@ Respondé ÚNICAMENTE con el siguiente JSON, sin ningún texto antes ni después
         }
 
         const geminiRes = await fetch(
-            `${GEMINI_BASE}/v1beta/models/gemini-3.6-flash:generateContent?key=${apiKey}`,
+            `${GEMINI_BASE}/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
             {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
